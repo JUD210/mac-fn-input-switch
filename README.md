@@ -1,6 +1,6 @@
 # 맥 fn 키 한/영 전환 바로잡기
 
-마지막 업데이트: 2026-12-10 17:02 +09:00
+마지막 업데이트: 2026-12-11 08:53 +09:00
 
 맥에서 fn(🌐) 키로 한/영을 바꿀 때 이런 일이 있었다면 이 설정으로 고칠 수 있습니다.
 
@@ -78,7 +78,7 @@ bash ~/mac-fn-input-switch-main/uninstall.sh
 | 키보드 단축키 | "입력 메뉴에서 다음 소스 선택"을 F19로 켭니다. "이전 입력 소스 선택"이 F19에 걸려 있으면 끕니다. |
 | fn(🌐) 키 설정 | "동작 안 함"으로 바꿉니다. |
 
-처음 설치할 때 원래 값을 `~/Library/Application Support/mac-fn-input-switch/`에 백업하고, `uninstall.sh`가 그 값으로 되돌립니다. 원인은 fn 한 번에 입력 소스 전환이 두 번 일어나는 것(fn 자체 동작 + 다른 경로)이었고, fn 신호를 macOS에 보내지 않는 방식으로 막았습니다. Karabiner에서 프로필을 바꾸면 `install.sh`를 다시 실행하세요. F19를 다른 용도로 쓰고 있다면 겹칩니다.
+처음 설치할 때 원래 값을 `~/Library/Application Support/mac-fn-input-switch/`에 백업하고, `uninstall.sh`가 그 값으로 되돌립니다. Karabiner에서 프로필을 바꾸면 `install.sh`를 다시 실행하세요. F19를 다른 용도로 쓰고 있다면 겹칩니다.
 
 git이 있다면 이렇게 설치해도 됩니다.
 
